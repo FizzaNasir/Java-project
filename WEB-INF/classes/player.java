@@ -1,5 +1,5 @@
 
-public class player {
+public class Soccerplayer {
 			String name1,name2 ;
 	       int points1,points2 ;
 	       
